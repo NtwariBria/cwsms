@@ -1,0 +1,1 @@
+This is a system managment developed by GATETE NTWARI BRILLIANT i study SAINT JOSEPH INTERGRAT TECHNICAL COLLEGE
